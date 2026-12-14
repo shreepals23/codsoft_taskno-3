@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic>=2
+PyJWT
+python-multipart
+pymysql
+cryptography
